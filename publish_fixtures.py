@@ -11,11 +11,12 @@ def service(n):
   if n.lower().startswith(prefix): return s
  return n
 fixtures={}
-for i in range(14):
- day=(today+timedelta(days=i)).isoformat()
- url='https://livesport.guide/api/public/v1/schedule?'+urlencode({'country':'GB','sport':'football','date':day,'limit':100})
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'FootballOnTV-Personal/0.3','Accept':'application/json'}),timeout=30) as r: data=json.load(r)
+for days in (14,7):
+ url='https://livesport.guide/api/public/v1/schedule?'+urlencode({'country':'GB','sport':'football','days':days,'limit':100})
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'FootballOnTV-Personal/0.4','Accept':'application/json'}),timeout=30) as r: data=json.load(r)
  for f in data['fixtures']: fixtures[f['id']]=f
+ print('Lookahead',days,'returned',len(data['fixtures']),'dates',sorted({f['kickoffUtc'][:10] for f in data['fixtures']}))
+
 out=[]
 for f in fixtures.values():
  comp=comps.get(f['competitionSlug'])
