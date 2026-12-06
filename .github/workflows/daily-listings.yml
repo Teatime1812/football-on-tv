@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - '.github/workflows/daily-listings.yml'
+      - 'publish_fixtures.py'
 permissions:
   contents: write
   pages: write
