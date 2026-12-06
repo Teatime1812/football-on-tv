@@ -1,1 +1,64 @@
-{"updatedAt":null,"matches":[],"note":"No verified feed yet"}
+{
+  "updatedAt": "2026-12-06T15:58:21.194260+00:00",
+  "matches": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "competition": "Premier League",
+      "kickoff": "2026-12-06T16:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Premier League",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Football",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/tottenham-hotspur-vs-arsenal-on-tv-cmsl17mrb00sgjr886zvjphm8"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Plymouth Parkway",
+      "away": "Barnet",
+      "competition": "FA Cup",
+      "kickoff": "2026-12-06T17:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "TNT Sports 1",
+          "service": "TNT Sports",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "service": "TNT Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/plymouth-parkway-vs-barnet-on-tv-cmwb0h4yh0cjts601rf1xpizw"
+      ],
+      "verification": "single-provider"
+    }
+  ],
+  "note": "Single-provider listings; coverage may be incomplete"
+}
