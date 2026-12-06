@@ -1,0 +1,18 @@
+name: Single provider test
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python publish_fixtures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: single-provider-matches
+          path: matches.json
