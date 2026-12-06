@@ -1,1 +1,15 @@
-{"name":"Football on TV","short_name":"Football on TV","start_url":"./","display":"standalone","background_color":"#145c43","theme_color":"#145c43","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "Football on TV",
+  "short_name": "Football on TV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071125",
+  "theme_color": "#071125",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
