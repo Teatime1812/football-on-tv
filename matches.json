@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:19:08.307882+00:00",
+  "updatedAt": "2026-12-07T08:15:08.153474+00:00",
   "matches": [
     {
       "home": "Guiseley",
@@ -22,35 +22,6 @@
       ],
       "sources": [
         "https://livesport.guide/match/guiseley-vs-notts-county-on-tv-cmwb0h5500ckos601xz9bnebf"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Swansea City",
-      "away": "Bolton Wanderers",
-      "competition": "Championship",
-      "kickoff": "2026-12-08T19:45:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/swansea-city-vs-bolton-wanderers-on-tv-cmsl1815g0344jr88r1pvoty4"
       ],
       "verification": "single-provider"
     },
