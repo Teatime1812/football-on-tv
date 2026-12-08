@@ -1,33 +1,67 @@
 {
-  "updatedAt": "2026-12-07T08:15:08.153474+00:00",
+  "updatedAt": "2026-12-08T07:55:20.049409+00:00",
   "matches": [
     {
-      "home": "Guiseley",
-      "away": "Notts County",
-      "competition": "FA Cup",
-      "kickoff": "2026-12-07T19:30:00.000Z",
+      "home": "Blackburn Rovers",
+      "away": "Norwich City",
+      "competition": "Championship",
+      "kickoff": "2026-12-08T19:45:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
         {
-          "name": "TNT Sports 1",
-          "service": "TNT Sports",
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
           "free": false
         },
         {
-          "name": "HBO Max",
-          "service": "TNT Sports",
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
           "free": false
         }
       ],
       "sources": [
-        "https://livesport.guide/match/guiseley-vs-notts-county-on-tv-cmwb0h5500ckos601xz9bnebf"
+        "https://livesport.guide/match/blackburn-rovers-vs-norwich-city-on-tv-cmsl1817j034mjr88e3j88qkm"
       ],
       "verification": "single-provider"
     },
     {
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "competition": "Championship",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/millwall-vs-sheffield-united-on-tv-cmsl1816v034gjr884u3h27rv"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Swansea City",
+      "away": "Bolton Wanderers",
       "competition": "Championship",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "confirmed": true,
@@ -50,7 +84,36 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/west-bromwich-albion-vs-cardiff-city-on-tv-cmsl180y0033yjr88jd2dh4mm"
+        "https://livesport.guide/match/swansea-city-vs-bolton-wanderers-on-tv-cmsl1815g0344jr88r1pvoty4"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Wrexham",
+      "away": "Charlton Athletic",
+      "competition": "Championship",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/wrexham-vs-charlton-athletic-on-tv-cmsl180xb033sjr884ga2ydxj"
       ],
       "verification": "single-provider"
     },
@@ -84,8 +147,8 @@
       "verification": "single-provider"
     },
     {
-      "home": "Wrexham",
-      "away": "Charlton Athletic",
+      "home": "West Bromwich Albion",
+      "away": "Cardiff City",
       "competition": "Championship",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "confirmed": true,
@@ -108,7 +171,7 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/wrexham-vs-charlton-athletic-on-tv-cmsl180xb033sjr884ga2ydxj"
+        "https://livesport.guide/match/west-bromwich-albion-vs-cardiff-city-on-tv-cmsl180y0033yjr88jd2dh4mm"
       ],
       "verification": "single-provider"
     }
