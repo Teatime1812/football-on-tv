@@ -1,11 +1,45 @@
 {
-  "updatedAt": "2026-12-09T08:34:39.760965+00:00",
+  "updatedAt": "2026-12-10T08:46:02.612820+00:00",
   "matches": [
     {
-      "home": "Derby County",
-      "away": "Bristol City",
+      "home": "Bolton Wanderers",
+      "away": "Wrexham",
       "competition": "Championship",
-      "kickoff": "2026-12-09T19:45:00.000Z",
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Football",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/bolton-wanderers-vs-wrexham-on-tv-cmsl181jt035sjr88bupxihb2"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Queens Park Rangers",
+      "away": "Watford",
+      "competition": "Championship",
+      "kickoff": "2026-12-12T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -26,44 +60,15 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/derby-county-vs-bristol-city-on-tv-cmsl181b2035gjr88hzrw6nh5"
+        "https://livesport.guide/match/queens-park-rangers-vs-watford-on-tv-cmsl181l50364jr880ssqlecu"
       ],
       "verification": "single-provider"
     },
     {
       "home": "Preston North End",
-      "away": "Portsmouth",
+      "away": "Middlesbrough",
       "competition": "Championship",
-      "kickoff": "2026-12-09T19:45:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/preston-north-end-vs-portsmouth-on-tv-cmsl1819q0354jr881ni9rx04"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Lincoln City",
-      "away": "Stoke City",
-      "competition": "Championship",
-      "kickoff": "2026-12-09T19:45:00.000Z",
+      "kickoff": "2026-12-12T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -84,15 +89,15 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/lincoln-city-vs-stoke-city-on-tv-cmsl181ae035ajr88vb3rx5vm"
+        "https://livesport.guide/match/preston-north-end-vs-middlesbrough-on-tv-cmsl181lu036ajr88r3r1ss9m"
       ],
       "verification": "single-provider"
     },
     {
-      "home": "Southampton",
-      "away": "Burnley",
+      "home": "Stoke City",
+      "away": "West Bromwich Albion",
       "competition": "Championship",
-      "kickoff": "2026-12-09T20:00:00.000Z",
+      "kickoff": "2026-12-12T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -102,12 +107,12 @@
           "free": false
         },
         {
-          "name": "Sky Sports+",
+          "name": "Sky Sports",
           "service": "Sky Sports",
           "free": false
         },
         {
-          "name": "Sky Sports",
+          "name": "Sky Sports+",
           "service": "Sky Sports",
           "free": false
         },
@@ -123,7 +128,7 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/southampton-vs-burnley-on-tv-cmsl181br035mjr88ahmcz8dc"
+        "https://livesport.guide/match/stoke-city-vs-west-bromwich-albion-on-tv-cmsl181ki035yjr88m93izu1l"
       ],
       "verification": "single-provider"
     }
