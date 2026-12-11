@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:46:02.612820+00:00",
+  "updatedAt": "2026-12-11T08:29:45.473426+00:00",
   "matches": [
     {
       "home": "Bolton Wanderers",
@@ -65,35 +65,6 @@
       "verification": "single-provider"
     },
     {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "competition": "Championship",
-      "kickoff": "2026-12-12T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/preston-north-end-vs-middlesbrough-on-tv-cmsl181lu036ajr88r3r1ss9m"
-      ],
-      "verification": "single-provider"
-    },
-    {
       "home": "Stoke City",
       "away": "West Bromwich Albion",
       "competition": "Championship",
@@ -129,6 +100,35 @@
       ],
       "sources": [
         "https://livesport.guide/match/stoke-city-vs-west-bromwich-albion-on-tv-cmsl181ki035yjr88m93izu1l"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Preston North End",
+      "away": "Middlesbrough",
+      "competition": "Championship",
+      "kickoff": "2026-12-12T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/preston-north-end-vs-middlesbrough-on-tv-cmsl181lu036ajr88r3r1ss9m"
       ],
       "verification": "single-provider"
     }
