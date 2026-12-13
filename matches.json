@@ -1,118 +1,16 @@
 {
-  "updatedAt": "2026-12-12T08:16:43.947934+00:00",
+  "updatedAt": "2026-12-13T08:34:44.183761+00:00",
   "matches": [
     {
-      "home": "Queens Park Rangers",
-      "away": "Watford",
-      "competition": "Championship",
-      "kickoff": "2026-12-12T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/queens-park-rangers-vs-watford-on-tv-cmsl181l50364jr880ssqlecu"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "competition": "Championship",
-      "kickoff": "2026-12-12T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/preston-north-end-vs-middlesbrough-on-tv-cmsl181lu036ajr88r3r1ss9m"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Stoke City",
-      "away": "West Bromwich Albion",
-      "competition": "Championship",
-      "kickoff": "2026-12-12T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Football",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/stoke-city-vs-west-bromwich-albion-on-tv-cmsl181ki035yjr88m93izu1l"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Manchester City",
-      "away": "Chelsea",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton",
       "competition": "Premier League",
-      "kickoff": "2026-12-12T17:30:00.000Z",
+      "kickoff": "2026-12-13T14:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
         {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Football",
+          "name": "Sky Sports Premier League",
           "service": "Sky Sports",
           "free": false
         },
@@ -123,7 +21,89 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/manchester-city-vs-chelsea-on-tv-cmsl17n7y00uajr8813t8ymlq"
+        "https://livesport.guide/match/brighton-and-hove-albion-vs-everton-on-tv-cmsl17ncm00vgjr88vp58d4e9"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Arsenal",
+      "away": "AFC Bournemouth",
+      "competition": "Premier League",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/arsenal-vs-afc-bournemouth-on-tv-cmsl17nd900vmjr88hf3hzjq0"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "competition": "Premier League",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/sunderland-vs-nottingham-forest-on-tv-cmsl17n7a00u4jr88hef9sfq2"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Lincoln City",
+      "away": "Norwich City",
+      "competition": "Championship",
+      "kickoff": "2026-12-13T14:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/lincoln-city-vs-norwich-city-on-tv-cmsl181p30374jr88647njcr2"
       ],
       "verification": "single-provider"
     }
