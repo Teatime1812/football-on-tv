@@ -1,16 +1,26 @@
 {
-  "updatedAt": "2026-12-14T09:06:52.457882+00:00",
+  "updatedAt": "2026-12-17T07:37:03.574588+00:00",
   "matches": [
     {
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "competition": "Premier League",
-      "kickoff": "2026-12-14T20:00:00.000Z",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "competition": "Championship",
+      "kickoff": "2026-12-18T20:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
         {
           "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
           "service": "Sky Sports",
           "free": false
         },
@@ -26,7 +36,7 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/hull-city-vs-tottenham-hotspur-on-tv-cmsl17na100usjr88i5f9w94p"
+        "https://livesport.guide/match/west-bromwich-albion-vs-sheffield-united-on-tv-cmsl181rm037sjr88tab5wokx"
       ],
       "verification": "single-provider"
     }
