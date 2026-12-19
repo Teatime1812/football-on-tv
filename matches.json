@@ -1,11 +1,69 @@
 {
-  "updatedAt": "2026-12-18T07:40:55.138815+00:00",
+  "updatedAt": "2026-12-19T07:25:41.820948+00:00",
   "matches": [
     {
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
+      "home": "Watford",
+      "away": "Bolton Wanderers",
       "competition": "Championship",
-      "kickoff": "2026-12-18T20:00:00.000Z",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/watford-vs-bolton-wanderers-on-tv-cmsl181sa037yjr88fvv5udfx"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "competition": "Championship",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/millwall-vs-charlton-athletic-on-tv-cmsl181tk038ajr88zo8b1jsp"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Birmingham City",
+      "away": "West Ham United",
+      "competition": "Championship",
+      "kickoff": "2026-12-19T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -36,7 +94,65 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/west-bromwich-albion-vs-sheffield-united-on-tv-cmsl181rm037sjr88tab5wokx"
+        "https://livesport.guide/match/birmingham-city-vs-west-ham-united-on-tv-cmsl181uu038mjr88b9s4p8b9"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "competition": "Championship",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/bristol-city-vs-cardiff-city-on-tv-cmsl181u7038gjr887ujzmmc8"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "competition": "Championship",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/swansea-city-vs-preston-north-end-on-tv-cmsl181sx0384jr88gngkpfj4"
       ],
       "verification": "single-provider"
     }
