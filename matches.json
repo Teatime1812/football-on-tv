@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T07:25:41.820948+00:00",
+  "updatedAt": "2026-12-20T07:28:50.916615+00:00",
   "matches": [
     {
-      "home": "Watford",
-      "away": "Bolton Wanderers",
-      "competition": "Championship",
-      "kickoff": "2026-12-19T12:30:00.000Z",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "competition": "Premier League",
+      "kickoff": "2026-12-20T14:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -26,44 +26,15 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/watford-vs-bolton-wanderers-on-tv-cmsl181sa037yjr88fvv5udfx"
+        "https://livesport.guide/match/sunderland-vs-crystal-palace-on-tv-cmsl17ndx00vsjr88cjzopkp7"
       ],
       "verification": "single-provider"
     },
     {
-      "home": "Millwall",
-      "away": "Charlton Athletic",
-      "competition": "Championship",
-      "kickoff": "2026-12-19T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/millwall-vs-charlton-athletic-on-tv-cmsl181tk038ajr88zo8b1jsp"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Birmingham City",
-      "away": "West Ham United",
-      "competition": "Championship",
-      "kickoff": "2026-12-19T12:30:00.000Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "competition": "Premier League",
+      "kickoff": "2026-12-20T14:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -78,81 +49,47 @@
           "free": false
         },
         {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Football",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
           "name": "NOW",
           "service": "Sky Sports",
           "free": false
         }
       ],
       "sources": [
-        "https://livesport.guide/match/birmingham-city-vs-west-ham-united-on-tv-cmsl181uu038mjr88b9s4p8b9"
+        "https://livesport.guide/match/brighton-and-hove-albion-vs-ipswich-town-on-tv-cmsl17nhw00wsjr88olofmj9x"
       ],
       "verification": "single-provider"
     },
     {
-      "home": "Bristol City",
-      "away": "Cardiff City",
-      "competition": "Championship",
-      "kickoff": "2026-12-19T12:30:00.000Z",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "competition": "Premier League",
+      "kickoff": "2026-12-20T14:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Premier League",
+          "service": "Sky Sports",
+          "free": false
+        },
         {
           "name": "Sky Sports+",
           "service": "Sky Sports",
           "free": false
         },
         {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
           "name": "NOW",
           "service": "Sky Sports",
           "free": false
         }
       ],
       "sources": [
-        "https://livesport.guide/match/bristol-city-vs-cardiff-city-on-tv-cmsl181u7038gjr887ujzmmc8"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Swansea City",
-      "away": "Preston North End",
-      "competition": "Championship",
-      "kickoff": "2026-12-19T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/swansea-city-vs-preston-north-end-on-tv-cmsl181sx0384jr88gngkpfj4"
+        "https://livesport.guide/match/nottingham-forest-vs-everton-on-tv-cmsl17nek00vyjr88azb5uaqo"
       ],
       "verification": "single-provider"
     }
