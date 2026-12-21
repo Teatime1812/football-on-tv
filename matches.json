@@ -1,11 +1,79 @@
 {
-  "updatedAt": "2026-12-20T07:28:50.916615+00:00",
+  "updatedAt": "2026-12-21T07:54:13.150002+00:00",
   "matches": [
     {
-      "home": "Sunderland",
-      "away": "Crystal Palace",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "competition": "Premier League",
-      "kickoff": "2026-12-20T14:00:00.000Z",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Football",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/chelsea-vs-aston-villa-on-tv-cmsl17nh800wmjr889mnpe9bb"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "competition": "Championship",
+      "kickoff": "2026-12-26T12:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Football",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/sheffield-united-vs-middlesbrough-on-tv-cmsl181zh039sjr88cc3sxuaa"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "competition": "Championship",
+      "kickoff": "2026-12-26T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -26,70 +94,31 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/sunderland-vs-crystal-palace-on-tv-cmsl17ndx00vsjr88cjzopkp7"
+        "https://livesport.guide/match/bolton-wanderers-vs-burnley-on-tv-cmsl1826q039yjr88i4qgsthe"
       ],
       "verification": "single-provider"
     },
     {
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
+      "home": "Aston Villa",
+      "away": "Leeds United",
       "competition": "Premier League",
-      "kickoff": "2026-12-20T14:00:00.000Z",
+      "kickoff": "2026-12-26T12:30:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
         {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
+          "name": "TNT Sports 1",
+          "service": "TNT Sports",
           "free": false
         },
         {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
+          "name": "HBO Max",
+          "service": "TNT Sports",
           "free": false
         }
       ],
       "sources": [
-        "https://livesport.guide/match/brighton-and-hove-albion-vs-ipswich-town-on-tv-cmsl17nhw00wsjr88olofmj9x"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "competition": "Premier League",
-      "kickoff": "2026-12-20T14:00:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Premier League",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/nottingham-forest-vs-everton-on-tv-cmsl17nek00vyjr88azb5uaqo"
+        "https://livesport.guide/match/aston-villa-vs-leeds-united-on-tv-cmsl17nyd00yyjr88kjw8skhy"
       ],
       "verification": "single-provider"
     }
