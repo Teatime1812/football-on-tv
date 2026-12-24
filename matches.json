@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:42:24.360514+00:00",
+  "updatedAt": "2026-12-24T07:43:00.685050+00:00",
   "matches": [
     {
       "home": "Sheffield United",
@@ -90,6 +90,35 @@
       ],
       "sources": [
         "https://livesport.guide/match/aston-villa-vs-leeds-united-on-tv-cmsl17nyd00yyjr88kjw8skhy"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "competition": "Championship",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/stoke-city-vs-wrexham-on-tv-cmsl1828v03agjr88wq6umzw4"
       ],
       "verification": "single-provider"
     }
