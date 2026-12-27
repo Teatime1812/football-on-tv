@@ -1,11 +1,103 @@
 {
-  "updatedAt": "2026-12-26T07:33:03.623673+00:00",
+  "updatedAt": "2026-12-27T07:32:13.957475+00:00",
   "matches": [
     {
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "competition": "Premier League",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Premier League",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/coventry-city-vs-chelsea-on-tv-cmsl17nxp00ysjr88l0p40w3p"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "competition": "Premier League",
+      "kickoff": "2026-12-27T16:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Premier League",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/manchester-united-vs-nottingham-forest-on-tv-cmsl17nly00xsjr88u8gc61mr"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "competition": "Premier League",
+      "kickoff": "2026-12-27T19:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports Main Event",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports Premier League",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/crystal-palace-vs-arsenal-on-tv-cmsl17nwz00ymjr88jpkgtpf6"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Wrexham",
+      "away": "Blackburn Rovers",
       "competition": "Championship",
-      "kickoff": "2026-12-26T12:30:00.000Z",
+      "kickoff": "2026-12-29T18:00:00.000Z",
       "confirmed": true,
       "status": "upcoming",
       "channels": [
@@ -36,89 +128,7 @@
         }
       ],
       "sources": [
-        "https://livesport.guide/match/sheffield-united-vs-middlesbrough-on-tv-cmsl181zh039sjr88cc3sxuaa"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "competition": "Championship",
-      "kickoff": "2026-12-26T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/bolton-wanderers-vs-burnley-on-tv-cmsl1826q039yjr88i4qgsthe"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "competition": "Premier League",
-      "kickoff": "2026-12-26T12:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "TNT Sports 1",
-          "service": "TNT Sports",
-          "free": false
-        },
-        {
-          "name": "HBO Max",
-          "service": "TNT Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/aston-villa-vs-leeds-united-on-tv-cmsl17nyd00yyjr88kjw8skhy"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Stoke City",
-      "away": "Wrexham",
-      "competition": "Championship",
-      "kickoff": "2026-12-26T15:00:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/stoke-city-vs-wrexham-on-tv-cmsl1828v03agjr88wq6umzw4"
+        "https://livesport.guide/match/wrexham-vs-blackburn-rovers-on-tv-cmsl182eo03bsjr883xh33hy6"
       ],
       "verification": "single-provider"
     }
