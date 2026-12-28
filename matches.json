@@ -1,98 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:32:13.957475+00:00",
+  "updatedAt": "2026-12-28T07:57:34.098111+00:00",
   "matches": [
-    {
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "competition": "Premier League",
-      "kickoff": "2026-12-27T14:00:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Premier League",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports+",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/coventry-city-vs-chelsea-on-tv-cmsl17nxp00ysjr88l0p40w3p"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "competition": "Premier League",
-      "kickoff": "2026-12-27T16:30:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Premier League",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/manchester-united-vs-nottingham-forest-on-tv-cmsl17nly00xsjr88u8gc61mr"
-      ],
-      "verification": "single-provider"
-    },
-    {
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "competition": "Premier League",
-      "kickoff": "2026-12-27T19:00:00.000Z",
-      "confirmed": true,
-      "status": "upcoming",
-      "channels": [
-        {
-          "name": "Sky Sports Main Event",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "Sky Sports Premier League",
-          "service": "Sky Sports",
-          "free": false
-        },
-        {
-          "name": "NOW",
-          "service": "Sky Sports",
-          "free": false
-        }
-      ],
-      "sources": [
-        "https://livesport.guide/match/crystal-palace-vs-arsenal-on-tv-cmsl17nwz00ymjr88jpkgtpf6"
-      ],
-      "verification": "single-provider"
-    },
     {
       "home": "Wrexham",
       "away": "Blackburn Rovers",
@@ -129,6 +37,93 @@
       ],
       "sources": [
         "https://livesport.guide/match/wrexham-vs-blackburn-rovers-on-tv-cmsl182eo03bsjr883xh33hy6"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Hull City",
+      "away": "Leeds United",
+      "competition": "Premier League",
+      "kickoff": "2026-12-29T19:30:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/hull-city-vs-leeds-united-on-tv-cmsl17o1u00zsjr88npeuhg7y"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/norwich-city-vs-charlton-athletic-on-tv-cmsl182hd03cgjr88i3hgpcrz"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/watford-vs-wolverhampton-wanderers-on-tv-cmsl182g003c4jr882g7byvtn"
       ],
       "verification": "single-provider"
     }
