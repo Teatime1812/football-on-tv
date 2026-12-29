@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:57:34.098111+00:00",
+  "updatedAt": "2026-12-29T07:50:21.576362+00:00",
   "matches": [
     {
       "home": "Wrexham",
@@ -99,6 +99,64 @@
       "verification": "single-provider"
     },
     {
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/derby-county-vs-sheffield-united-on-tv-cmsl182jb03cyjr88z6v5ovoi"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Bristol City",
+      "away": "Stoke City",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/bristol-city-vs-stoke-city-on-tv-cmsl182km03dajr8831uofvub"
+      ],
+      "verification": "single-provider"
+    },
+    {
       "home": "Watford",
       "away": "Wolverhampton Wanderers",
       "competition": "Championship",
@@ -124,6 +182,122 @@
       ],
       "sources": [
         "https://livesport.guide/match/watford-vs-wolverhampton-wanderers-on-tv-cmsl182g003c4jr882g7byvtn"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/burnley-vs-lincoln-city-on-tv-cmsl182jz03d4jr88dh3h2wor"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/west-bromwich-albion-vs-preston-north-end-on-tv-cmsl182fc03byjr88pcwwsh17"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/millwall-vs-portsmouth-on-tv-cmsl182i003cmjr883sjyu510"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "competition": "Championship",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/swansea-city-vs-queens-park-rangers-on-tv-cmsl182go03cajr88auellfxi"
       ],
       "verification": "single-provider"
     }
