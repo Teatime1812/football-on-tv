@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:45:01.285639+00:00",
+  "updatedAt": "2027-01-01T07:45:19.704157+00:00",
   "matches": [
     {
       "home": "Millwall",
@@ -32,6 +32,64 @@
       ],
       "sources": [
         "https://livesport.guide/match/millwall-vs-wolverhampton-wanderers-on-tv-cmsl182ml03dsjr88l9ysr1se"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "competition": "Championship",
+      "kickoff": "2027-01-01T15:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/swansea-city-vs-charlton-athletic-on-tv-cmsl182y503egjr8808ubcl6b"
+      ],
+      "verification": "single-provider"
+    },
+    {
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "competition": "Championship",
+      "kickoff": "2027-01-01T15:00:00.000Z",
+      "confirmed": true,
+      "status": "upcoming",
+      "channels": [
+        {
+          "name": "Sky Sports+",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "Sky Sports",
+          "service": "Sky Sports",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "service": "Sky Sports",
+          "free": false
+        }
+      ],
+      "sources": [
+        "https://livesport.guide/match/watford-vs-queens-park-rangers-on-tv-cmsl182xh03eajr88ls1v1irz"
       ],
       "verification": "single-provider"
     }
